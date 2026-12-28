@@ -1,10 +1,10 @@
 {
-  "notes": "Corrige as pernas do boneco do menu girando de lado.",
+  "notes": "3.0: mods novos de Bed Wars, animações da 1.7, 8 chapéus, 19 bandanas, asas refeitas e menus animados.",
   "jar": {
-    "version": "2.30",
-    "name": "GhostClient-2.30.jar",
-    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-2.30.jar",
-    "sha256": "5e2d9d6ef66d20a90c22f1a2c18dc34049388e0c2c40d43ed1605c126be468a9"
+    "version": "3.0",
+    "name": "GhostClient-3.0.jar",
+    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.0.jar",
+    "sha256": "d134262d562462cbc859aaa302203a85ed23eae65dce477135885d1f4abc8e86"
   },
   "launcher": {
     "version": "2.10",
