@@ -1,10 +1,10 @@
 {
-  "notes": "3.0: mods novos de Bed Wars, animações da 1.7, 8 chapéus, 19 bandanas, asas refeitas e menus animados.",
+  "notes": "3.1: asas refeitas do zero, com penas, couro e ossos em 3D. Testado junto com o OptiFine.",
   "jar": {
-    "version": "3.0",
-    "name": "GhostClient-3.0.jar",
-    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.0.jar",
-    "sha256": "d134262d562462cbc859aaa302203a85ed23eae65dce477135885d1f4abc8e86"
+    "version": "3.1",
+    "name": "GhostClient-3.1.jar",
+    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.1.jar",
+    "sha256": "290c0c40b99d72bc1096bedaff30f53873eb92f8b3d98b65da88f9d5d224e80c"
   },
   "launcher": {
     "version": "2.10",
