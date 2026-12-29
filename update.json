@@ -1,10 +1,10 @@
 {
-  "notes": "3.1: asas refeitas do zero, com penas, couro e ossos em 3D. Testado junto com o OptiFine.",
+  "notes": "3.2: motion blur sem fantasma, cores novas (RGB, pulso e degradê), 30 miras novas e zoom funcionando com o OptiFine.",
   "jar": {
-    "version": "3.1",
-    "name": "GhostClient-3.1.jar",
-    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.1.jar",
-    "sha256": "290c0c40b99d72bc1096bedaff30f53873eb92f8b3d98b65da88f9d5d224e80c"
+    "version": "3.2",
+    "name": "GhostClient-3.2.jar",
+    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.2.jar",
+    "sha256": "22d7498d8c379d6c9754b24c1efe88d5fa4c980fbb15ac522dc079ccedba56f4"
   },
   "launcher": {
     "version": "2.10",
