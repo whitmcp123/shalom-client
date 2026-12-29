@@ -1,15 +1,21 @@
 {
-  "notes": "3.2: motion blur sem fantasma, cores novas (RGB, pulso e degradê), 30 miras novas e zoom funcionando com o OptiFine.",
+  "notes": "3.3: telas de carregamento, configurações do Minecraft no tema do Shalom com busca, TNT Time, tamanho dos menus e dos mods, motion blur novo e launcher com atualização própria.",
   "jar": {
-    "version": "3.2",
-    "name": "GhostClient-3.2.jar",
-    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.2.jar",
-    "sha256": "22d7498d8c379d6c9754b24c1efe88d5fa4c980fbb15ac522dc079ccedba56f4"
+    "version": "3.3",
+    "name": "GhostClient-3.3.jar",
+    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/GhostClient-3.3.jar",
+    "sha256": "d3ca78db2111780a770d4880be2838c1fa134833643b314e795a9052bbf8d81a"
   },
   "launcher": {
     "version": "2.10",
     "name": "ShalomClient-2.10.exe",
     "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/ShalomClient-2.10.exe",
     "sha256": "58270a2792117b897665f5162b01a801eece6e33ab976be1050666de132f7b53"
+  },
+  "principal": {
+    "version": "3.3",
+    "name": "ShalomClient-3.3.exe",
+    "url": "https://raw.githubusercontent.com/whitmcp123/shalom-client/main/ShalomClient-3.3.exe",
+    "sha256": "d0be62b625935944d946814a4b7f30fd0279bab79859f58c0a818dbc6c266009"
   }
 }
